@@ -1,0 +1,11 @@
+{
+  "+919900112233": {
+    "name": "Anil Kumar",
+    "phone": "+919900112233",
+    "pan": "AAAAA1111A",
+    "email": "anil.kumar@example.com",
+    "address": "Hyderabad, Telangana",
+    "kycStatus": "verified",
+    "existingLoans": []
+  }
+}

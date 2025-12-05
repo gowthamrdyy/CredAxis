@@ -1,0 +1,12 @@
+{
+    "AAAAA1111A": {
+        "creditScore": 740,
+        "historySummary": "Good",
+        "activeLoans": 0
+    },
+    "BBBBB2222B": {
+        "creditScore": 660,
+        "historySummary": "Average",
+        "activeLoans": 1
+    }
+}
